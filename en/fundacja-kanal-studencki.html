@@ -23,6 +23,10 @@ a{color:#2337B0}a:hover{color:#121E6E}
 html{scroll-behavior:smooth}
 @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
 img,video{max-width:100%}
+a[style*="min-height: 380px"] img{transition:transform .35s cubic-bezier(.2,.7,.3,1)}
+a[style*="min-height: 380px"]:hover img,a[style*="min-height: 380px"]:focus-visible img{transform:scale(1.04) rotate(-1deg)}
+a[style*="min-height: 380px"]:focus-visible{outline:4px solid #2337B0;outline-offset:4px}
+@media (prefers-reduced-motion: reduce){a[style*="min-height: 380px"] img{transition:none}}
 h1,h2,h3{overflow-wrap:break-word;hyphens:auto}
 @media (min-width:761px){
  [style*="padding: 40px 56px 96px"]{max-width:1240px!important;padding-left:clamp(40px,7vw,128px)!important;padding-right:clamp(40px,7vw,128px)!important}
