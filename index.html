@@ -31,7 +31,7 @@ html{scroll-behavior:smooth}
 img,video{max-width:100%}
 #cs-cursor{position:fixed;left:-200px;top:-200px;z-index:50;pointer-events:none;padding:11px 18px 12px;background:#2337B0;color:#F3EEE2;font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:16px;line-height:1;white-space:nowrap;border-radius:18px 225px 18px 255px / 255px 18px 225px 18px;box-shadow:0 6px 18px rgba(18,30,110,.25);opacity:0;transform:translate(-50%,-50%) scale(.85) rotate(-2deg);transition:opacity .15s ease,transform .15s ease}
 #cs-cursor.on{opacity:1;transform:translate(-50%,-50%) scale(1) rotate(-2deg)}
-@media (pointer:fine){a[style*="min-height: 380px"],a[style*="min-height: 380px"] *{cursor:none!important}}
+@media (pointer:fine){a[style*="min-height: 380px"],a[style*="min-height: 380px"] *,.cs-zone,.cs-zone *{cursor:none!important}}
 @media (prefers-reduced-motion: reduce){#cs-cursor{transition:none}}
 @media (pointer:fine){html,body{cursor:url(assets/cursor-padel.svg) 9 5,url(assets/cursor-padel.png) 9 5,auto}a,a *,button,summary,label{cursor:url(assets/cursor-padel-hit.svg) 5 5,url(assets/cursor-padel-hit.png) 5 5,pointer}}
 a[style*="min-height: 380px"] img{transition:transform .35s cubic-bezier(.2,.7,.3,1)}
@@ -231,8 +231,14 @@ h1,h2,h3{overflow-wrap:break-word;hyphens:auto}
   var c = document.getElementById('cs-cursor');
   if (!c || !window.matchMedia('(pointer: fine)').matches) return;
   document.querySelectorAll('a[style*="min-height: 380px"]').forEach(function (a) {
-    a.addEventListener('pointermove', function (e) { c.style.left = e.clientX + 'px'; c.style.top = e.clientY + 'px'; c.classList.add('on'); });
-    a.addEventListener('pointerleave', function () { c.classList.remove('on'); });
+    var zone = [a], n = a.nextElementSibling;
+    for (var i = 0; i < 2 && n && n.tagName === 'DIV'; i++) { zone.push(n); n = n.nextElementSibling; }
+    zone.forEach(function (el) {
+      el.classList.add('cs-zone');
+      el.addEventListener('pointermove', function (e) { c.style.left = e.clientX + 'px'; c.style.top = e.clientY + 'px'; c.classList.add('on'); });
+      el.addEventListener('pointerleave', function () { c.classList.remove('on'); });
+      if (el !== a) el.addEventListener('click', function (e) { if (!window.getSelection().toString()) window.location.href = a.href; });
+    });
   });
   window.addEventListener('scroll', function () { c.classList.remove('on'); }, { passive: true });
 })();
