@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emilka Nagłowska · UX Research i Design</title>
+<meta name="description" content="Portfolio UX: Emilka Nagłowska — badania, analiza i projektowanie interfejsów.">
+<meta property="og:title" content="Emilka Nagłowska · UX Research i Design">
+<meta property="og:description" content="Portfolio UX: Emilka Nagłowska — badania, analiza i projektowanie interfejsów.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='44' fill='%23D9F04A' stroke='%232337B0' stroke-width='8'/%3E%3Cpath d='M18 28c20 12 20 32 2 46M82 28C62 40 62 60 80 74' fill='none' stroke='%23fff' stroke-width='7' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>
+body{margin:0;background:#F3EEE2}
+a{color:#2337B0}a:hover{color:#121E6E}
+.pilka-blizej{transform-box:view-box;transform-origin:110px 190px;animation:pilkaBlizej 5s linear infinite}
+.pilka-lot{animation:pilkaLot 5s infinite}
+.pilka-zgniot{transform-box:view-box;transform-origin:100px 170px;animation:pilkaZgniot 5s linear infinite}
+.pilka-cien{transform-box:view-box;transform-origin:118px 182px;animation:pilkaCien 5s infinite}
+@keyframes pilkaBlizej{0%{transform:scale(.42);opacity:0}4%{opacity:1}22%{transform:scale(.62)}48%{transform:scale(.84)}64%{transform:scale(.95)}74%{transform:scale(1)}92%{transform:scale(1);opacity:1}100%{transform:scale(1);opacity:0}}
+@keyframes pilkaLot{0%{transform:translateY(-230px);animation-timing-function:cubic-bezier(.55,0,1,.45)}22%{transform:translateY(0);animation-timing-function:cubic-bezier(0,.55,.45,1)}35%{transform:translateY(-94px);animation-timing-function:cubic-bezier(.55,0,1,.45)}48%{transform:translateY(0);animation-timing-function:cubic-bezier(0,.55,.45,1)}56%{transform:translateY(-34px);animation-timing-function:cubic-bezier(.55,0,1,.45)}64%{transform:translateY(0);animation-timing-function:cubic-bezier(0,.55,.45,1)}69%{transform:translateY(-12px);animation-timing-function:cubic-bezier(.55,0,1,.45)}74%,100%{transform:translateY(0)}}
+@keyframes pilkaZgniot{0%,19%{transform:scale(1,1)}21%{transform:scale(.93,1.09)}22%{transform:scale(1.22,.78)}24.5%{transform:scale(.97,1.04)}27%,46%{transform:scale(1,1)}47.5%{transform:scale(.96,1.05)}48%{transform:scale(1.12,.88)}50%{transform:scale(1,1)}63.5%{transform:scale(.98,1.02)}64%{transform:scale(1.06,.94)}66%,100%{transform:scale(1,1)}}
+@keyframes pilkaCien{0%{transform:scale(.35);opacity:.12;animation-timing-function:cubic-bezier(.55,0,1,.45)}22%{transform:scale(1);opacity:.55;animation-timing-function:cubic-bezier(0,.55,.45,1)}35%{transform:scale(.7);opacity:.32;animation-timing-function:cubic-bezier(.55,0,1,.45)}48%{transform:scale(1);opacity:.55;animation-timing-function:cubic-bezier(0,.55,.45,1)}56%{transform:scale(.88);opacity:.45;animation-timing-function:cubic-bezier(.55,0,1,.45)}64%,100%{transform:scale(1);opacity:.55}}
+@media (prefers-reduced-motion: reduce){.pilka-blizej,.pilka-lot,.pilka-zgniot,.pilka-cien{animation:none}}
+</style>
+<style>
+@font-face{font-family:'Bricolage Grotesque';font-style:normal;font-display:swap;font-weight:200 800;src:url(assets/fonts/bricolage-grotesque-latin-ext-opsz-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Bricolage Grotesque';font-style:normal;font-display:swap;font-weight:200 800;src:url(assets/fonts/bricolage-grotesque-latin-opsz-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+img,video{max-width:100%}
+h1,h2,h3{overflow-wrap:break-word;hyphens:auto}
+@media (max-width:760px){
+ [style*="padding: 40px 56px 96px"]{padding-left:20px!important;padding-right:20px!important}
+ [style*="repeat(12, minmax(0, 1fr))"]{display:block!important}
+ [style*="repeat(12, minmax(0, 1fr))"]>[style*="grid-column: 1 / span 3"]{margin-bottom:8px}
+ [style*="repeat(12, minmax(0, 1fr))"]>[style*="grid-column: 1 / span 3"] span[style*="font-size: 96px"]{font-size:64px!important}
+ [style*="margin: 56px 0 0 34%"]{margin-left:0!important}
+ h2[style*="font-size: 44px"]{font-size:32px!important}
+ svg[style*="rotate(8deg)"]{position:relative!important;display:block;width:96px!important;top:0!important;margin:0 0 8px auto}
+ section[style*="aspect-ratio: 2 / 1"]{aspect-ratio:auto!important;min-height:470px}
+ section[style*="aspect-ratio: 2 / 1"] p{max-width:70%!important}
+ section[style*="aspect-ratio: 2 / 1"] h1{max-width:92%!important}
+ section[style*="aspect-ratio: 2 / 1"] svg[style*="right: 14%"]{width:72px!important;right:8%!important;top:9%!important}
+ [style*="padding: 48px 48px 44px"]{padding:32px 22px!important}
+ [style*="min-height: 380px"]{min-height:0!important;padding:24px!important}
+}
+</style>
+</head>
+<body>
+<div id="root" style="position: relative; overflow-x: clip; background: #F3EEE2; color: #2337B0; font-family: 'Bricolage Grotesque', sans-serif; min-height: 100vh">
+<svg width="0" height="0" style="position: absolute" aria-hidden="true">
+<filter id="kr" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency="1.1" numOctaves="2" seed="7" result="n"></feTurbulence><feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -1.7 1.4" result="m"></feColorMatrix><feComposite in="SourceGraphic" in2="m" operator="in"></feComposite></filter>
+<filter id="drz"><feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="3" result="t"></feTurbulence><feDisplacementMap in="SourceGraphic" in2="t" scale="5"></feDisplacementMap></filter>
+</svg>
+<div style="max-width: 1280px; margin: 0 auto; padding: 40px 56px 96px; box-sizing: border-box">
+<header style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px 32px; padding-bottom: 20px; border-bottom: 2px solid rgba(35, 55, 176, 0.25)">
+<a href="index.html" style="display: inline-flex; align-items: center; gap: 10px; font-size: 19px; font-weight: 800; letter-spacing: -0.02em; text-decoration: none"><span style="width: 12px; height: 12px; border-radius: 50%; background: #E4572E; flex: none" aria-hidden="true"></span>Emilka Nagłowska</a>
+<nav style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 30px; font-size: 16px; font-weight: 600; letter-spacing: 0.01em"><a href="#projekty" style="text-decoration: none; padding: 10px 0">Case studies</a><a href="#proces" style="text-decoration: none; padding: 10px 0">Jak myślę</a><a href="#kontakt" style="text-decoration: none; padding: 10px 0">Kontakt</a><a href="CV_Emilia_Naglowska.pdf" target="_blank" rel="noopener" style="display: inline-block; padding: 8px 18px; font-weight: 800; text-decoration: none; border: 2px solid #2337B0; border-radius: 18px 225px 18px 255px / 255px 18px 225px 18px">CV (PDF)</a></nav>
+</header>
+
+<section style="position: relative; margin-top: 48px; background: #2350D8; color: #FFFFFF; border: 6px solid #2337B0; aspect-ratio: 2 / 1; overflow: hidden">
+<svg viewBox="0 0 1200 600" preserveAspectRatio="none" style="position: absolute; inset: 0; width: 100%; height: 100%" aria-hidden="true">
+<g fill="none" stroke="#FFFFFF" stroke-width="5">
+<line x1="0" y1="70" x2="1200" y2="70"></line><line x1="0" y1="530" x2="1200" y2="530"></line>
+<line x1="600" y1="0" x2="600" y2="600"></line>
+<line x1="300" y1="70" x2="300" y2="530"></line><line x1="900" y1="70" x2="900" y2="530"></line>
+<line x1="300" y1="300" x2="900" y2="300"></line>
+</g>
+<rect x="596" y="0" width="8" height="600" fill="#0C1633" opacity="0.35"></rect>
+</svg>
+<svg viewBox="0 0 1200 600" style="position: absolute; inset: 0; width: 100%; height: 100%" aria-hidden="true">
+<path d="M420 250 Q520 110 640 200 Q760 290 860 150 Q910 90 975 140" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-dasharray="0.1 12" opacity="0.55"></path>
+<g fill="#FFFFFF" opacity="0.6"><circle cx="420" cy="250" r="5"></circle><circle cx="640" cy="200" r="5"></circle><circle cx="860" cy="150" r="5"></circle></g>
+</svg>
+<svg id="hero-ball" viewBox="0 0 200 200" style="position: absolute; right: 14%; top: 14%; width: 13%; overflow: visible" aria-hidden="true">
+<g class="pilka-blizej">
+<ellipse class="pilka-cien" cx="118" cy="182" rx="70" ry="14" fill="#0C1633" opacity="0.55"></ellipse>
+<g class="pilka-lot"><g class="pilka-zgniot">
+<circle cx="100" cy="90" r="80" fill="#D9F04A"></circle>
+<path d="M36 46 C80 70 80 120 40 140 M164 40 C120 66 120 120 162 142" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round"></path>
+</g></g>
+</g>
+</svg>
+<p style="position: absolute; left: 3%; top: 15%; margin: 0; max-width: 21%; font-size: 17px; line-height: 1.4; font-weight: 600">Emilka Nagłowska<br>Research&amp;Design</p>
+<h1 style="position: absolute; left: 3.5%; bottom: 8%; margin: 0; max-width: 72%; font-size: clamp(40px, 5.8vw, 74px); line-height: 0.95; font-weight: 800; letter-spacing: -0.035em"><span style="background: #2350D8; padding: 0 10px; margin-left: -10px; -webkit-box-decoration-break: clone; box-decoration-break: clone; line-height: 1.08">Badam,<br>Analizuję, <br>Projektuję,<br></span></h1>
+</section>
+<section>
+<div style="margin-top: 32px; display: flex; flex-wrap: wrap; gap: 14px">
+<a href="#projekty" style="display: inline-block; padding: 12px 22px; background: #2337B0; color: #F3EEE2; font-size: 18px; font-weight: 800; text-decoration: none; border-radius: 255px 18px 225px 18px / 18px 225px 18px 255px">Zobacz projekty ↓</a>
+<a href="CV_Emilia_Naglowska.pdf" target="_blank" rel="noopener" style="display: inline-block; padding: 9px 20px; font-size: 18px; font-weight: 800; text-decoration: none; border: 3px solid #2337B0; border-radius: 18px 225px 18px 255px / 255px 18px 225px 18px">Pobierz CV (PDF)</a>
+</div>
+</section>
+
+<section id="projekty" style="margin-top: 120px">
+<div style="display: flex; align-items: center; gap: 18px; margin-bottom: 36px"><h2 style="margin: 0; font-size: 40px; font-weight: 800; letter-spacing: -0.025em">4 projekty w 30 sekund</h2><svg viewBox="0 0 300 20" preserveAspectRatio="none" style="display: block; width: 200px; height: 16px" aria-hidden="true"><path filter="url(#drz)" d="M4 12 C60 2 90 18 150 10 S250 4 296 12" fill="none" stroke="#2337B0" stroke-width="5" stroke-linecap="round" vector-effect="non-scaling-stroke"></path></svg></div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 32px">
+<a href="#p01" style="display: flex; flex-direction: column; text-decoration: none">
+<div style="background: #F2A7B8; border-radius: 255px 18px 225px 18px / 18px 225px 18px 255px; transform: rotate(-0.8deg); height: 230px; display: flex; align-items: center; justify-content: center; padding: 14px; box-sizing: border-box">
+<img src="assets/mockup-raport-laptop.png" alt="Laptop z interaktywnym raportem Kompetentni 2026" style="display: block; max-height: 205px; max-width: 100%; width: auto; height: auto"></div>
+<span style="margin-top: 20px; font-size: 32px; font-weight: 800; line-height: 1; letter-spacing: -0.04em; filter: url(#kr)">01</span>
+<strong style="margin-top: 8px; font-size: 22px; font-weight: 800; line-height: 1.1; letter-spacing: -0.02em; min-height: 50px">Kompetentni 2026: badanie i raport</strong>
+<span style="margin-top: 10px; font-size: 16px; line-height: 1.45"><b>Cel:</b> Sprawić, żeby studenci chcieli przeczytać raport o rynku pracy.</span>
+<span style="margin-top: 6px; font-size: 16px; line-height: 1.45"><b>Moja rola:</b> badania, user flow, makiety, prototyp hi-fi, wdrożenie</span>
+<span style="margin-top: auto; padding-top: 16px"><b style="display: inline-block; padding: 0 8px; margin-left: -8px; font-size: 40px; font-weight: 800; line-height: 0.95; letter-spacing: -0.04em; background: linear-gradient(transparent 52%, #D9F04A 52%, #D9F04A 92%, transparent 92%)">200+</b><span style="display: block; margin-top: 6px; font-size: 15px">ankietowanych osób</span></span>
+</a><a href="#p02" style="display: flex; flex-direction: column; text-decoration: none">
+<div style="background: #D9F04A; border-radius: 18px 225px 18px 255px / 255px 18px 225px 18px; transform: rotate(0.7deg); height: 230px; display: flex; align-items: center; justify-content: center; padding: 14px; box-sizing: border-box">
+<img src="assets/mockup-lexi-telefon.png" alt="Telefon z ekranem głównym aplikacji Lexi" style="display: block; max-height: 205px; max-width: 100%; width: auto; height: auto"></div>
+<span style="margin-top: 20px; font-size: 32px; font-weight: 800; line-height: 1; letter-spacing: -0.04em; filter: url(#kr)">02</span>
+<strong style="margin-top: 8px; font-size: 22px; font-weight: 800; line-height: 1.1; letter-spacing: -0.02em; min-height: 50px">Lexi</strong>
+<span style="margin-top: 10px; font-size: 16px; line-height: 1.45"><b>Cel:</b> Aplikacja do nauki słownictwa, która łączy powtórki z kontekstem.</span>
+<span style="margin-top: 6px; font-size: 16px; line-height: 1.45"><b>Moja rola:</b> research, architektura, design system, hi-fi, nadzór nad wdrożeniem</span>
+<span style="margin-top: auto; padding-top: 16px"><b style="display: inline-block; padding: 0 8px; margin-left: -8px; font-size: 40px; font-weight: 800; line-height: 0.95; letter-spacing: -0.04em; background: linear-gradient(transparent 52%, #F2A7B8 52%, #F2A7B8 92%, transparent 92%)">7.8/10</b><span style="display: block; margin-top: 6px; font-size: 15px">w audycie heurystycznym</span></span>
+</a><a href="#p03" style="display: flex; flex-direction: column; text-decoration: none">
+<div style="background: #ECE5D3; border-radius: 255px 18px 225px 18px / 18px 225px 18px 255px; transform: rotate(-0.5deg); height: 230px; display: flex; align-items: center; justify-content: center; padding: 14px; box-sizing: border-box; padding-top: 0px; padding-bottom: 0px">
+<img src="assets/mockup-strona-laptop.png" alt="Laptop ze stroną projektu Kompetentni" style="display: block; max-height: 205px; max-width: 100%; width: auto; height: auto"></div>
+<span style="margin-top: 20px; font-size: 32px; font-weight: 800; line-height: 1; letter-spacing: -0.04em; filter: url(#kr)">03</span>
+<strong style="margin-top: 8px; font-size: 22px; font-weight: 800; line-height: 1.1; letter-spacing: -0.02em; min-height: 50px">Strona projektu Kompetentni</strong>
+<span style="margin-top: 10px; font-size: 16px; line-height: 1.45"><b>Cel:</b> Pokazać, że Kompetentni to więcej niż konferencja.</span>
+<span style="margin-top: 6px; font-size: 16px; line-height: 1.45"><b>Moja rola:</b> rozmowy z zespołem, architektura informacji, wireframes, design system</span>
+<span style="margin-top: auto; padding-top: 16px"><b style="display: inline-block; padding: 0 8px; margin-left: -8px; font-size: 40px; font-weight: 800; line-height: 0.95; letter-spacing: -0.04em; background: linear-gradient(transparent 52%, #D9F04A 52%, #D9F04A 92%, transparent 92%)">4</b><span style="display: block; margin-top: 6px; font-size: 15px">zaprojektowane podstrony</span></span>
+</a><a href="#p04" style="display: flex; flex-direction: column; text-decoration: none">
+<div style="background: #F2A7B8; border-radius: 18px 225px 18px 255px / 255px 18px 225px 18px; transform: rotate(0.9deg); height: 230px; display: flex; align-items: center; justify-content: center; padding: 14px; box-sizing: border-box">
+<img src="assets/mockup-fundacja-tablet.png" alt="Tablet ze stroną wolontariatu Fundacji Kanał Studencki" style="display: block; max-height: 205px; max-width: 100%; width: auto; height: auto"></div>
+<span style="margin-top: 20px; font-size: 32px; font-weight: 800; line-height: 1; letter-spacing: -0.04em; filter: url(#kr)">04</span>
+<strong style="margin-top: 8px; font-size: 22px; font-weight: 800; line-height: 1.1; letter-spacing: -0.02em; min-height: 50px">Fundacja Kanał Studencki</strong>
+<span style="margin-top: 10px; font-size: 16px; line-height: 1.45"><b>Cel:</b> Uprościć drogę do zostania wolontariuszem.</span>
+<span style="margin-top: 6px; font-size: 16px; line-height: 1.45"><b>Moja rola:</b> diagnoza ścieżki użytkownika, architektura informacji, makiety</span>
+<span style="margin-top: auto; padding-top: 16px"><b style="display: inline-block; padding: 0 8px; margin-left: -8px; font-size: 40px; font-weight: 800; line-height: 0.95; letter-spacing: -0.04em; background: linear-gradient(transparent 52%, #F2A7B8 52%, #F2A7B8 92%, transparent 92%)">18</b><span style="display: block; margin-top: 6px; font-size: 15px">zrekrutowanych wolontariuszy</span></span>
+</a>
+</div>
+</section>
+
+<section id="proces" style="margin-top: 140px; background: #D9F04A; border-radius: 255px 18px 225px 18px / 18px 225px 18px 255px; padding: 48px 48px 44px">
+<h2 style="margin: 0; font-size: 44px; font-weight: 800; letter-spacing: -0.025em">Jak myślę</h2>
+<p style="margin: 12px 0 0; max-width: 640px; font-size: 19px; line-height: 1.5">Każdy projekt zaczynam od kropek, nie od ekranów. W każdym z czterech przeszłam tę samą drogę.</p>
+<svg viewBox="0 0 1160 70" preserveAspectRatio="none" style="display: block; width: 100%; height: 70px; margin-top: 26px" aria-hidden="true">
+<path filter="url(#drz)" d="M70 34 C200 6 300 62 410 34 S610 6 750 34 S960 62 1090 34" fill="none" stroke="#2337B0" stroke-width="4" stroke-linecap="round" stroke-dasharray="0.1 14" vector-effect="non-scaling-stroke"></path>
+<circle cx="70" cy="34" r="13" fill="#2337B0" filter="url(#kr)"></circle><circle cx="410" cy="34" r="13" fill="#2337B0" filter="url(#kr)"></circle><circle cx="750" cy="34" r="13" fill="#2337B0" filter="url(#kr)"></circle><circle cx="1090" cy="34" r="20" fill="#E4572E" filter="url(#kr)"></circle>
+</svg>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 28px; margin-top: 16px"><div><b style="display: block; font-size: 22px; font-weight: 800; margin-bottom: 6px"><span style="color: #2337B0">1</span> Zrozumieć</b><span style="font-size: 16px; line-height: 1.5">Wywiady, ankiety, literatura naukowa, przegląd tego, co już jest.</span></div><div><b style="display: block; font-size: 22px; font-weight: 800; margin-bottom: 6px"><span style="color: #2337B0">2</span> Uporządkować</b><span style="font-size: 16px; line-height: 1.5">Mapa empatii, punkty bólu, user flow, architektura informacji.</span></div><div><b style="display: block; font-size: 22px; font-weight: 800; margin-bottom: 6px"><span style="color: #2337B0">3</span> Zaprojektować</b><span style="font-size: 16px; line-height: 1.5">Wireframes, design system, prototyp high fidelity.</span></div><div><b style="display: block; font-size: 22px; font-weight: 800; margin-bottom: 6px"><span style="color: #E4572E">4</span> Wdrożyć i ulepszać</b><span style="font-size: 16px; line-height: 1.5">Audyt heurystyczny, testy z użytkownikami, wdrożenie z zespołem.</span></div></div>
+</section>
+
+<section id="p01" style="margin-top: 140px">
+<div style="display: flex; align-items: baseline; gap: 18px; flex-wrap: wrap"><span style="font-size: 72px; font-weight: 800; line-height: 0.85; letter-spacing: -0.05em; filter: url(#kr)">01</span><h3 style="margin: 0; font-size: 44px; font-weight: 800; letter-spacing: -0.025em; line-height: 1.02">Kompetentni 2026: badanie i raport</h3></div>
+<p style="margin: 14px 0 0; font-size: 19px; line-height: 1.5"><b>Ten projekt pokazuje:</b> badania z dwiema grupami (studenci i rekruterzy) i przełożenie ich na nawigację</p>
+<div style="margin-top: 28px; background: #F2A7B8; border-radius: 255px 18px 225px 18px / 18px 225px 18px 255px; padding: 40px; display: flex; justify-content: center; min-height: 380px; box-sizing: border-box; position: relative; overflow: hidden">
+<img src="assets/mockup-raport-laptop.png" alt="Laptop z interaktywnym raportem Kompetentni 2026" style="display: block; width: 540px; max-width: 100%; height: auto; align-self: center">
+</div>
+<div style="margin-top: 14px; display: flex; align-items: center; flex-wrap: wrap; gap: 10px 12px; padding: 20px 28px; background: #2337B0; color: #F3EEE2; border-radius: 18px 225px 18px 255px / 255px 18px 225px 18px"><b style="display: inline-block; margin-right: 10px; padding: 5px 16px 6px; background: #D9F04A; color: #2337B0; font-size: 17px; font-weight: 800; border-radius: 14px 4px 16px 5px / 5px 16px 4px 14px; transform: rotate(-1.5deg)">Moja rola</b><span style="font-size: 17px; font-weight: 600; padding: 6px 15px 7px; border: 2px solid #F3EEE2; border-radius: 999px; white-space: nowrap">badania</span><span style="font-size: 17px; font-weight: 600; padding: 6px 15px 7px; border: 2px solid #F3EEE2; border-radius: 999px; white-space: nowrap">user flow</span><span style="font-size: 17px; font-weight: 600; padding: 6px 15px 7px; border: 2px solid #F3EEE2; border-radius: 999px; white-space: nowrap">makiety</span><span style="font-size: 17px; font-weight: 600; padding: 6px 15px 7px; border: 2px solid #F3EEE2; border-radius: 999px; white-space: nowrap">prototyp hi-fi</span><span style="font-size: 17px; font-weight: 600; padding: 6px 15px 7px; border: 2px solid #F3EEE2; border-radius: 999px; white-space: nowrap">wdrożenie</span></div>
+<div style="margin-top: 22px; display: flex; flex-wrap: wrap; gap: 18px"><div style="flex: 1 1 220px; padding: 22px 24px; border: 3px solid #2337B0; border-radius: 255px 18px 225px 18px / 18px 225px 18px 255px"><b style="display: block; font-size: 19px; margin-bottom: 8px">Wyzwanie</b><span style="font-size: 16px; line-height: 1.5">Statyczny, 60-stronicowy PDF, do którego nikt nie miał motywacji dotrzeć.</span></div><div style="flex: 1 1 220px; padding: 22px 24px; border: 3px solid #2337B0; border-radius: 18px 225px 18px 255px / 255px 18px 225px 18px"><b style="display: block; font-size: 19px; margin-bottom: 8px">Co odkryłam</b><span style="font-size: 16px; line-height: 1.5">Problemem nie była treść, tylko forma. Studenci potrzebują różnych tematów na różnych etapach szukania pracy.</span></div><div style="flex: 1 1 220px; padding: 22px 24px; border: 3px solid #2337B0; border-radius: 255px 18px 225px 18px / 18px 225px 18px 255px"><b style="display: block; font-size: 19px; margin-bottom: 8px">Co zmieniłam</b><span style="font-size: 16px; line-height: 1.5">Interaktywny raport na stronie z podwójną nawigacją: po rozdziałach i po tagach tematycznych.</span></div><div style="flex: 1 1 220px; padding: 22px 24px; background: #2337B0; color: #F3EEE2; border-radius: 18px 225px 18px 255px / 255px 18px 225px 18px"><b style="display: block; font-size: 19px; margin-bottom: 10px">Efekt</b><span style="display: inline-block; font-size: 44px; font-weight: 800; line-height: 1; letter-spacing: -0.04em; color: #D9F04A">200+</span><span style="display: block; margin-top: 8px; font-size: 16px; line-height: 1.45">ankietowanych osób, raport wdrożony w Elementorze</span></div></div>
+<a href="kompetentni-raport.html" style="display: inline-block; margin-top: 22px; font-size: 18px; font-weight: 800; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 5px">Pełne case study <span style="color: #E4572E">→</span></a>
+</section><section id="p02" style="margin-top: 140px">
+<div style="display: flex; align-items: baseline; gap: 18px; flex-wrap: wrap"><span style="font-size: 72px; font-weight: 800; line-height: 0.85; letter-spacing: -0.05em; filter: url(#kr)">02</span><h3 style="margin: 0; font-size: 44px; font-weight: 800; letter-spacing: -0.025em; line-height: 1.02">Lexi</h3></div>
+<p style="margin: 14px 0 0; font-size: 19px; line-height: 1.5"><b>Ten projekt pokazuje:</b> prowadzenie produktu od własnej potrzeby do wdrożenia, w dialogu z AI</p>
+<div style="margin-top: 28px; background: #D9F04A; border-radius: 18px 225px 18px 255px / 255px 18px 225px 18px; padding: 40px; display: flex; justify-content: center; min-height: 380px; box-sizing: border-box; position: relative">
+<img src="assets/mockup-lexi-telefon.png" alt="Telefon z ekranem głównym aplikacji Lexi" style="display: block; width: 315px; max-width: 100%; height: auto; align-self: center">
+</div>
+<div style="margin-top: 14px; display: flex; align-items: center; flex-wrap: wrap; gap: 10px 12px; padding: 20px 28px; background: #2337B0; color: #F3EEE2; border-radius: 255px 18px 225px 18px / 18px 225px 18px 255px"><b style="display: inline-block; margin-right: 10px; padding: 5px 16px 6px; background: #D9F04A; color: #2337B0; font-size: 17px; font-weight: 800; border-radius: 14px 4px 16px 5px / 5px 16px 4px 14px; transform: rotate(-1.5deg)">Moja rola</b><span style="font-size: 17px; font-weight: 600; padding: 6px 15px 7px; border: 2px solid #F3EEE2; border-radius: 999px; white-space: nowrap">research</span><span style="font-size: 17px; font-weight: 600; padding: 6px 15px 7px; border: 2px solid #F3EEE2; border-radius: 999px; white-space: nowrap">architektura</span><span style="font-size: 17px; font-weight: 600; padding: 6px 15px 7px; border: 2px solid #F3EEE2; border-radius: 999px; white-space: nowrap">design system</span><span style="font-size: 17px; font-weight: 600; padding: 6px 15px 7px; border: 2px solid #F3EEE2; border-radius: 999px; white-space: nowrap">hi-fi</span><span style="font-size: 17px; font-weight: 600; padding: 6px 15px 7px; border: 2px solid #F3EEE2; border-radius: 999px; white-space: nowrap">nadzór nad wdrożeniem</span></div>
+<div style="margin-top: 22px; display: flex; flex-wrap: wrap; gap: 18px"><div style="flex: 1 1 220px; padding: 22px 24px; border: 3px solid #2337B0; border-radius: 255px 18px 225px 18px / 18px 225px 18px 255px"><b style="display: block; font-size: 19px; margin-bottom: 8px">Wyzwanie</b><span style="font-size: 16px; line-height: 1.5">Popularne aplikacje rozwiązują tylko fragment problemu: albo dają powtórki, albo kontekst.</span></div><div style="flex: 1 1 220px; padding: 22px 24px; border: 3px solid #2337B0; border-radius: 18px 225px 18px 255px / 255px 18px 225px 18px"><b style="display: block; font-size: 19px; margin-bottom: 8px">Co odkryłam</b><span style="font-size: 16px; line-height: 1.5">Badania z psychologii poznawczej: aktywne przypominanie i nauka rozłożona w czasie działają najlepiej.</span></div><div style="flex: 1 1 220px; padding: 22px 24px; border: 3px solid #2337B0; border-radius: 255px 18px 225px 18px / 18px 225px 18px 255px"><b style="display: block; font-size: 19px; margin-bottom: 8px">Co zmieniłam</b><span style="font-size: 16px; line-height: 1.5">Trzy moduły nauki i algorytm FSRS. Przed testami audyt heurystyczny 8 głównych ekranów.</span></div><div style="flex: 1 1 220px; padding: 22px 24px; background: #2337B0; color: #F3EEE2; border-radius: 18px 225px 18px 255px / 255px 18px 225px 18px"><b style="display: block; font-size: 19px; margin-bottom: 10px">Efekt</b><span style="display: inline-block; font-size: 44px; font-weight: 800; line-height: 1; letter-spacing: -0.04em; color: #D9F04A">41</span><span style="display: block; margin-top: 8px; font-size: 16px; line-height: 1.45">zaprojektowanych ekranów, wdrożonych z Claude Code</span></div></div>
+<a href="lexi.html" style="display: inline-block; margin-top: 22px; font-size: 18px; font-weight: 800; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 5px">Pełne case study <span style="color: #E4572E">→</span></a>
+</section><section id="p03" style="margin-top: 140px">
+<div style="display: flex; align-items: baseline; gap: 18px; flex-wrap: wrap"><span style="font-size: 72px; font-weight: 800; line-height: 0.85; letter-spacing: -0.05em; filter: url(#kr)">03</span><h3 style="margin: 0; font-size: 44px; font-weight: 800; letter-spacing: -0.025em; line-height: 1.02">Strona projektu Kompetentni</h3></div>
+<p style="margin: 14px 0 0; font-size: 19px; line-height: 1.5"><b>Ten projekt pokazuje:</b> architekturę informacji zbudowaną z perspektyw wielu osób</p>
+<div style="margin-top: 28px; background: #ECE5D3; border-radius: 255px 18px 225px 18px / 18px 225px 18px 255px; padding: 40px; display: flex; justify-content: center; min-height: 380px; box-sizing: border-box; position: relative">
+<img src="assets/mockup-strona-laptop.png" alt="Laptop ze stroną projektu Kompetentni" style="display: block; width: 440px; max-width: 100%; height: auto; align-self: center">
+</div>
+<div style="margin-top: 14px; display: flex; align-items: center; flex-wrap: wrap; gap: 10px 12px; padding: 20px 28px; background: #2337B0; color: #F3EEE2; border-radius: 18px 225px 18px 255px / 255px 18px 225px 18px"><b style="display: inline-block; margin-right: 10px; padding: 5px 16px 6px; background: #D9F04A; color: #2337B0; font-size: 17px; font-weight: 800; border-radius: 14px 4px 16px 5px / 5px 16px 4px 14px; transform: rotate(-1.5deg)">Moja rola</b><span style="font-size: 17px; font-weight: 600; padding: 6px 15px 7px; border: 2px solid #F3EEE2; border-radius: 999px; white-space: nowrap">rozmowy z zespołem</span><span style="font-size: 17px; font-weight: 600; padding: 6px 15px 7px; border: 2px solid #F3EEE2; border-radius: 999px; white-space: nowrap">architektura informacji</span><span style="font-size: 17px; font-weight: 600; padding: 6px 15px 7px; border: 2px solid #F3EEE2; border-radius: 999px; white-space: nowrap">wireframes</span><span style="font-size: 17px; font-weight: 600; padding: 6px 15px 7px; border: 2px solid #F3EEE2; border-radius: 999px; white-space: nowrap">design system</span></div>
+<div style="margin-top: 22px; display: flex; flex-wrap: wrap; gap: 18px"><div style="flex: 1 1 220px; padding: 22px 24px; border: 3px solid #2337B0; border-radius: 255px 18px 225px 18px / 18px 225px 18px 255px"><b style="display: block; font-size: 19px; margin-bottom: 8px">Wyzwanie</b><span style="font-size: 16px; line-height: 1.5">Stara strona mówiła tylko o konferencji. Raport i warsztaty były niewidoczne.</span></div><div style="flex: 1 1 220px; padding: 22px 24px; border: 3px solid #2337B0; border-radius: 18px 225px 18px 255px / 255px 18px 225px 18px"><b style="display: block; font-size: 19px; margin-bottom: 8px">Co odkryłam</b><span style="font-size: 16px; line-height: 1.5">Każdy filar projektu potrzebuje własnej podstrony, a strona główna ma być wejściem do całości.</span></div><div style="flex: 1 1 220px; padding: 22px 24px; border: 3px solid #2337B0; border-radius: 255px 18px 225px 18px / 18px 225px 18px 255px"><b style="display: block; font-size: 19px; margin-bottom: 8px">Co zmieniłam</b><span style="font-size: 16px; line-height: 1.5">Nowa architektura: trzy równoległe ścieżki zamiast listy funkcji eventu.</span></div><div style="flex: 1 1 220px; padding: 22px 24px; background: #2337B0; color: #F3EEE2; border-radius: 18px 225px 18px 255px / 255px 18px 225px 18px"><b style="display: block; font-size: 19px; margin-bottom: 10px">Efekt</b><span style="display: inline-block; font-size: 44px; font-weight: 800; line-height: 1; letter-spacing: -0.04em; color: #D9F04A">3</span><span style="display: block; margin-top: 8px; font-size: 16px; line-height: 1.45">ścieżki zamiast jednej, projekt czeka na wdrożenie</span></div></div>
+<a href="kompetentni-strona.html" style="display: inline-block; margin-top: 22px; font-size: 18px; font-weight: 800; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 5px">Pełne case study <span style="color: #E4572E">→</span></a>
+</section><section id="p04" style="margin-top: 140px">
+<div style="display: flex; align-items: baseline; gap: 18px; flex-wrap: wrap"><span style="font-size: 72px; font-weight: 800; line-height: 0.85; letter-spacing: -0.05em; filter: url(#kr)">04</span><h3 style="margin: 0; font-size: 44px; font-weight: 800; letter-spacing: -0.025em; line-height: 1.02">Fundacja Kanał Studencki</h3></div>
+<p style="margin: 14px 0 0; font-size: 19px; line-height: 1.5"><b>Ten projekt pokazuje:</b> znajdowanie friction pointów w ścieżce użytkownika</p>
+<div style="margin-top: 28px; background: #F2A7B8; border-radius: 18px 225px 18px 255px / 255px 18px 225px 18px; padding: 40px; display: flex; justify-content: center; min-height: 380px; box-sizing: border-box; position: relative">
+<img src="assets/mockup-fundacja-tablet.png" alt="Tablet ze stroną wolontariatu Fundacji Kanał Studencki" style="display: block; width: 470px; max-width: 100%; height: auto; align-self: center">
+</div>
+<div style="margin-top: 14px; display: flex; align-items: center; flex-wrap: wrap; gap: 10px 12px; padding: 20px 28px; background: #2337B0; color: #F3EEE2; border-radius: 255px 18px 225px 18px / 18px 225px 18px 255px"><b style="display: inline-block; margin-right: 10px; padding: 5px 16px 6px; background: #D9F04A; color: #2337B0; font-size: 17px; font-weight: 800; border-radius: 14px 4px 16px 5px / 5px 16px 4px 14px; transform: rotate(-1.5deg)">Moja rola</b><span style="font-size: 17px; font-weight: 600; padding: 6px 15px 7px; border: 2px solid #F3EEE2; border-radius: 999px; white-space: nowrap">diagnoza ścieżki użytkownika</span><span style="font-size: 17px; font-weight: 600; padding: 6px 15px 7px; border: 2px solid #F3EEE2; border-radius: 999px; white-space: nowrap">architektura informacji</span><span style="font-size: 17px; font-weight: 600; padding: 6px 15px 7px; border: 2px solid #F3EEE2; border-radius: 999px; white-space: nowrap">makiety</span></div>
+<div style="margin-top: 22px; display: flex; flex-wrap: wrap; gap: 18px"><div style="flex: 1 1 220px; padding: 22px 24px; border: 3px solid #2337B0; border-radius: 255px 18px 225px 18px / 18px 225px 18px 255px"><b style="display: block; font-size: 19px; margin-bottom: 8px">Wyzwanie</b><span style="font-size: 16px; line-height: 1.5">Żeby zgłosić się na wolontariat, trzeba było znaleźć PDF i przeczytać go w całości.</span></div><div style="flex: 1 1 220px; padding: 22px 24px; border: 3px solid #2337B0; border-radius: 18px 225px 18px 255px / 255px 18px 225px 18px"><b style="display: block; font-size: 19px; margin-bottom: 8px">Co odkryłam</b><span style="font-size: 16px; line-height: 1.5">PDF był główną barierą. Są dwie grupy: przyszli wolontariusze i partnerzy, i każda potrzebuje innej ścieżki.</span></div><div style="flex: 1 1 220px; padding: 22px 24px; border: 3px solid #2337B0; border-radius: 255px 18px 225px 18px / 18px 225px 18px 255px"><b style="display: block; font-size: 19px; margin-bottom: 8px">Co zmieniłam</b><span style="font-size: 16px; line-height: 1.5">Zakładka wolontariatu z podziałem na role i osobne ścieżki dla obu grup.</span></div><div style="flex: 1 1 220px; padding: 22px 24px; background: #2337B0; color: #F3EEE2; border-radius: 18px 225px 18px 255px / 255px 18px 225px 18px"><b style="display: block; font-size: 19px; margin-bottom: 10px">Efekt</b><span style="display: inline-block; font-size: 44px; font-weight: 800; line-height: 1; letter-spacing: -0.04em; color: #D9F04A">18</span><span style="display: block; margin-top: 8px; font-size: 16px; line-height: 1.45">zrekrutowanych wolontariuszy</span></div></div>
+<a href="fundacja-kanal-studencki.html" style="display: inline-block; margin-top: 22px; font-size: 18px; font-weight: 800; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 5px">Pełne case study <span style="color: #E4572E">→</span></a>
+</section>
+
+<section style="margin-top: 150px; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 32px; row-gap: 20px; align-items: start">
+<h2 style="grid-column: 1 / span 4; margin: 0; font-size: 40px; font-weight: 800; letter-spacing: -0.025em; line-height: 1.05">Narzędzia i metody</h2>
+<div style="grid-column: 5 / span 8; font-size: 18px; line-height: 1.6">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 18px 26px"><img src="assets/logo-figma.svg" alt="Figma" title="Figma" style="display: block; height: 38px; width: auto"><img src="assets/logo-miro.svg" alt="Miro" title="Miro" style="display: block; height: 38px; width: auto"><img src="assets/logo-monday.svg" alt="Monday" title="Monday" style="display: block; height: 38px; width: auto"><img src="assets/logo-gemini.svg" alt="Gemini" title="Gemini" style="display: block; height: 38px; width: auto"><img src="assets/logo-elementor.svg" alt="Elementor" title="Elementor" style="display: block; height: 38px; width: auto"><img src="assets/logo-claude.png" alt="Claude" title="Claude" style="display: block; height: 38px; width: auto"><img src="assets/logo-claude-code.svg" alt="Claude Code" title="Claude Code" style="display: block; height: 38px; width: auto"></div>
+<p style="margin: 22px 0 0"><b>Badania:</b> wywiady, ankiety, mapa empatii, przegląd literatury, audyt heurystyczny, testy z użytkownikami</p>
+<p style="margin: 6px 0 0"><b>Projektowanie:</b> user flow, architektura informacji, wireframes, design system, prototyp hi-fi</p>
+</div>
+</section>
+
+<section style="margin-top: 140px; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 32px; row-gap: 20px">
+<h2 style="grid-column: 1 / span 4; margin: 0; font-size: 40px; font-weight: 800; letter-spacing: -0.025em">O mnie</h2>
+<div style="grid-column: 5 / span 8; font-size: 20px; line-height: 1.55">
+<p style="margin: 0 0 16px">[Skąd przyszłaś do UX i co Cię w nim trzyma. Dwa, trzy zdania pisane tak, jak mówisz.]</p>
+<p style="margin: 0">Projekty Kompetentni i stronę fundacji robiłam jako wolontariuszka w Fundacji Kanał Studencki, w zespole i pod okiem mentorki. Lexi to mój własny produkt, od potrzeby po wdrożenie.</p>
+</div>
+</section>
+
+<section id="kontakt" style="margin-top: 150px">
+<p style="margin: 0 0 12px; font-size: 20px; font-weight: 600">Szukasz UX designerki, która łączy badania z projektowaniem? Napisz</p>
+<a href="mailto:emilkanaglowska@gmail.com" style="font-size: clamp(40px, 7vw, 96px); font-weight: 800; letter-spacing: -0.03em; text-decoration: none; display: inline-block">emilkanaglowska@gmail.com</a>
+<svg viewBox="0 0 300 20" preserveAspectRatio="none" style="display: block; width: min(900px, 100%); height: 24px" aria-hidden="true"><path filter="url(#drz)" d="M6 18 C100 4 180 26 260 14 S280 8 294 16" fill="none" stroke="#E4572E" stroke-width="6" stroke-linecap="round" vector-effect="non-scaling-stroke"></path></svg>
+<div style="margin-top: 28px; display: flex; flex-wrap: wrap; gap: 14px">
+<a href="CV_Emilia_Naglowska.pdf" target="_blank" rel="noopener" style="display: inline-block; padding: 12px 22px; background: #2337B0; color: #F3EEE2; font-size: 18px; font-weight: 800; text-decoration: none; border-radius: 255px 18px 225px 18px / 18px 225px 18px 255px">Pobierz CV (PDF)</a>
+<a href="https://www.linkedin.com/in/emilia-nag%C5%82owska-39a6542ba" target="_blank" rel="noopener" style="display: inline-block; padding: 9px 20px; font-size: 18px; font-weight: 800; text-decoration: none; border: 3px solid #2337B0; border-radius: 18px 225px 18px 255px / 255px 18px 225px 18px">LinkedIn</a>
+</div>
+<footer style="margin-top: 80px; font-size: 16px; text-align: right">© 2026</footer>
+</section>
+</div>
+<div id="lot" aria-hidden="true" style="position: absolute; left: 0; top: 0; width: 64px; height: 64px; z-index: 5; pointer-events: none; opacity: 0; will-change: transform"><svg viewBox="0 0 200 200" style="display: block; width: 100%; height: 100%; overflow: visible"><circle cx="100" cy="100" r="90" fill="#D9F04A" stroke="#2337B0" stroke-width="8"></circle><path d="M34 54 C80 80 80 124 38 150 M166 54 C120 80 120 124 162 150" fill="none" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round"></path></svg></div>
+</div>
+<script>
+(function () {
+  var root = document.getElementById('root'), b = document.getElementById('lot'), h = document.getElementById('hero-ball');
+  if (!root || !b || !h) return;
+  var mq = window.matchMedia('(prefers-reduced-motion: reduce)'), raf = 0;
+  function lec() {
+    var rr = root.getBoundingClientRect();
+    var vh = window.innerHeight, s = -rr.top, W = rr.width, H = rr.height;
+    if (mq.matches || s <= 4 || W < 700) { b.style.opacity = '0'; h.style.opacity = ''; return; }
+    var hr = h.getBoundingClientRect();
+    var hd = hr.width * 0.8, hx = hr.left - rr.left + hr.width * 0.5, hy = hr.top - rr.top + hr.width * 0.45;
+    var D = 64, inner = Math.min(W, 1280), pad = 56;
+    var left0 = (W - inner) / 2 + pad + D / 2, span = Math.max(160, inner - 2 * pad - D);
+    var L = 1100, p = s / L, k = Math.floor(p), t = p - k;
+    var tri = k % 2 === 0 ? t : 1 - t;
+    var fx = left0 + span * (1 - tri);
+    var fy = s + vh * 0.45 - Math.sin(Math.PI * t) * Math.min(150, vh * 0.16);
+    fy = Math.min(fy, H - 220);
+    var e0 = Math.min(1, s / 320), e = e0 * e0 * (3 - 2 * e0);
+    var x = hx + (fx - hx) * e, y = hy + (fy - hy) * e, d = hd + (D - hd) * e;
+    var hit = Math.max(0, 1 - Math.min(t, 1 - t) / 0.05) * e;
+    var sx = 1 - 0.2 * hit, sy = 1 + 0.16 * hit;
+    b.style.width = d + 'px'; b.style.height = d + 'px';
+    b.style.transform = 'translate(' + (x - d / 2) + 'px,' + (y - d / 2) + 'px) scale(' + sx + ',' + sy + ') rotate(' + (s * 0.45) + 'deg)';
+    b.style.opacity = '1';
+    h.style.opacity = String(1 - e);
+  }
+  function onScroll() { if (!raf) raf = requestAnimationFrame(function () { raf = 0; lec(); }); }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll);
+  if (mq.addEventListener) mq.addEventListener('change', onScroll);
+  lec();
+})();
+</script>
+</body>
+</html>
