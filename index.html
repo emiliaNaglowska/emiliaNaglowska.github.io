@@ -30,6 +30,13 @@ html{scroll-behavior:smooth}
 @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
 img,video{max-width:100%}
 h1,h2,h3{overflow-wrap:break-word;hyphens:auto}
+@media (min-width:761px){
+ [style*="padding: 40px 56px 96px"]{max-width:1240px!important;padding-left:clamp(40px,7vw,128px)!important;padding-right:clamp(40px,7vw,128px)!important}
+ section[style*="aspect-ratio: 2 / 1"]{aspect-ratio:auto!important;height:min(calc((min(100vw,1240px) - 2 * clamp(40px,7vw,128px)) / 2), calc(100vh - 210px));min-height:380px}
+ section[style*="position: relative; margin-top: 88px"]>h1{max-width:calc(100% - 200px)!important}
+ [style*="minmax(240px, 1fr)"]{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:28px!important}
+}
+@media (min-width:1100px){[style*="minmax(240px, 1fr)"]{grid-template-columns:repeat(4,minmax(0,1fr))!important}}
 @media (max-width:760px){
  [style*="padding: 40px 56px 96px"]{padding-left:20px!important;padding-right:20px!important}
  [style*="repeat(12, minmax(0, 1fr))"]{display:block!important}
@@ -221,8 +228,8 @@ h1,h2,h3{overflow-wrap:break-word;hyphens:auto}
     if (mq.matches || s <= 4 || W < 700) { b.style.opacity = '0'; h.style.opacity = ''; return; }
     var hr = h.getBoundingClientRect();
     var hd = hr.width * 0.8, hx = hr.left - rr.left + hr.width * 0.5, hy = hr.top - rr.top + hr.width * 0.45;
-    var D = 64, inner = Math.min(W, 1280), pad = 56;
-    var left0 = (W - inner) / 2 + pad + D / 2, span = Math.max(160, inner - 2 * pad - D);
+    var D = 64, hb = (document.querySelector('header') || root).getBoundingClientRect();
+    var left0 = hb.left - rr.left + D / 2, span = Math.max(160, hb.width - D);
     var L = 1100, p = s / L, k = Math.floor(p), t = p - k;
     var tri = k % 2 === 0 ? t : 1 - t;
     var fx = left0 + span * (1 - tri);
