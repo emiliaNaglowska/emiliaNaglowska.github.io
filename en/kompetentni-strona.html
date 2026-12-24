@@ -23,6 +23,7 @@ a{color:#2337B0}a:hover{color:#121E6E}
 html{scroll-behavior:smooth}
 @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
 img,video{max-width:100%}
+@media (max-width:1000px){nav[style*="position: sticky"]{position:static!important;max-width:none!important;flex-basis:100%!important}}
 #cs-cursor{position:fixed;left:-200px;top:-200px;z-index:50;pointer-events:none;padding:11px 18px 12px;background:#2337B0;color:#F3EEE2;font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:16px;line-height:1;white-space:nowrap;border-radius:18px 225px 18px 255px / 255px 18px 225px 18px;box-shadow:0 6px 18px rgba(18,30,110,.25);opacity:0;transform:translate(-50%,-50%) scale(.85) rotate(-2deg);transition:opacity .15s ease,transform .15s ease}
 #cs-cursor.on{opacity:1;transform:translate(-50%,-50%) scale(1) rotate(-2deg)}
 @media (pointer:fine){a[style*="min-height: 380px"],a[style*="min-height: 380px"] *,.cs-zone,.cs-zone *{cursor:none!important}}
